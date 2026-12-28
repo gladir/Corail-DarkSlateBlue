@@ -26,4 +26,8 @@ Voici la liste des différents fichiers proposés dans Corail-DarkSlateBlue :
 			<td><b>csv2xml.php</b></td>
 			<td>Cette commande permet de convertir un fichier source d'extension .csv en format .xml</td>
 		</tr>
+		<tr>
+			<td><b>ls.php</b></td>
+			<td>Cette commande permet d'afficher les fichiers d'un répertoire</td>
+		</tr>
 </table>
