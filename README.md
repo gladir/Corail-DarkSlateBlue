@@ -38,4 +38,8 @@ Voici la liste des différents fichiers proposés dans Corail-DarkSlateBlue :
 			<td><b>sort.php</b></td>
 			<td>Cette commande permet de trier un fichier texte</td>
 		</tr>
+		<tr>
+			<td><b>comp.php</b></td>
+			<td>Cette commande permet de comparer deux fichiers</td>
+		</tr>
 </table>
