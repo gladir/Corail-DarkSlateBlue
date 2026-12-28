@@ -34,4 +34,8 @@ Voici la liste des différents fichiers proposés dans Corail-DarkSlateBlue :
 			<td><b>od.php</b></td>
 			<td>Cette commande permet d'afficher le contenu d'un fichier selon un format spécifique</td>
 		</tr>
+		<tr>
+			<td><b>sort.php</b></td>
+			<td>Cette commande permet de trier un fichier texte</td>
+		</tr>
 </table>
