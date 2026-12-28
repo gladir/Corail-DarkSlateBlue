@@ -30,4 +30,8 @@ Voici la liste des différents fichiers proposés dans Corail-DarkSlateBlue :
 			<td><b>ls.php</b></td>
 			<td>Cette commande permet d'afficher les fichiers d'un répertoire</td>
 		</tr>
+		<tr>
+			<td><b>od.php</b></td>
+			<td>Cette commande permet d'afficher le contenu d'un fichier selon un format spécifique</td>
+		</tr>
 </table>
