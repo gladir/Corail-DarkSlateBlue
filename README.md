@@ -15,6 +15,10 @@ Voici la liste des différents fichiers proposés dans Corail-DarkSlateBlue :
 			<td>Cette commande permet de lancer la calculatrice arithmétique</td>
 		</tr>
 		<tr>
+			<td><b>cat.php</b></td>
+			<td>Cette commande permet d'afficher le contenu d'un fichier</td>
+		</tr>
+		<tr>
 			<td><b>csv2sql.php</b></td>
 			<td>Cette commande permet de convertir un fichier source d'extension .csv en format .sql</td>
 		</tr>		
